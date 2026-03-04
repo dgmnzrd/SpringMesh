@@ -137,6 +137,31 @@ Salida segura:
 
 ---
 
+## SpringMesh (PHP)
+
+Ubicación: `php/`
+
+Run (servidor local):
+```bash
+cd php
+php -S localhost:5174
+```
+
+---
+
+##SpringMesh (Rust / macroquad)
+
+Ubicación: `rust/`
+
+Build + run:
+Build + run:
+```bash
+cd rust
+cargo run --release
+```
+
+---
+
 ## Git
 
 Recomendado: `.gitignore` en la raíz para ignorar binarios, `.venv`, `.class`, etc.
