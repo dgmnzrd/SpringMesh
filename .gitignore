@@ -52,6 +52,8 @@ c/springmesh
 cpp/springmesh_cpp
 springmesh
 springmesh_cpp
+swift/springmesh_swift
+springmesh_swift
 
 # =========================
 # Java
