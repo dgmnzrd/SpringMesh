@@ -1,0 +1,81 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+*.code-workspace
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# =========================
+# C / C++ build artifacts
+# =========================
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.dSYM/
+*.dSYM/**
+
+# Binaries en tus carpetas
+c/springmesh
+cpp/springmesh_cpp
+springmesh
+springmesh_cpp
+
+# =========================
+# Java
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# =========================
+# Logs / temp
+# =========================
+*.log
+*.tmp
+*.swp
+*.swo
+
+# =========================
+# Node/Web (por si luego metes tooling)
+# =========================
+node_modules/
+dist/
+build/
+.env
+.env.*
