@@ -149,7 +149,7 @@ php -S localhost:5174
 
 ---
 
-##SpringMesh (Rust / macroquad)
+## SpringMesh (Rust / macroquad)
 
 Ubicación: `rust/`
 
