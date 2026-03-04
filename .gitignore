@@ -50,10 +50,12 @@ venv/
 # Binaries en tus carpetas
 c/springmesh
 cpp/springmesh_cpp
+objc/springmesh_objc
+swift/springmesh_swift
 springmesh
 springmesh_cpp
-swift/springmesh_swift
 springmesh_swift
+springmesh_objc
 
 # =========================
 # Java
